@@ -31,6 +31,10 @@ EXTRA_DIST = AUTHORS \
              contrib/* \
              doc/*
 
+EXTRA_DIST += README.md NEWS tools/__init__.py tools/ucsniff_report.py \
+              tests/test_ucsniff_report.py \
+              .github/workflows/offline-report-tests.yml
+
 CLEANFILES = -R auto4te.cache *~ *.log *.out *.cache *.so ucsniff
 
 dist-hook:

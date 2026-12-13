@@ -1,5 +1,20 @@
 UCSniff
 
+version:  3.21
+Date:  12/13/26
+
+NEW:
+1) Added ucsniff-report, an offline, metadata-only SIP/SDP exposure summary for classic PCAP and PCAPNG captures.
+2) Added regression tests and GitHub Actions coverage for the Python report helper.
+3) Refreshed README with current helper usage, privacy boundaries, legacy support status, and a clearly labeled modernization roadmap.
+
+NOTE:
+The legacy C/C++ capture application, GUI, and historical dependencies have not been modernized or validated on current operating systems by this release.
+
+---
+
+UCSniff
+
 version:  3.20
 Date:  6/8/12
 
