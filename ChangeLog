@@ -1,15 +1,30 @@
 UCSniff
 
+version:  3.22
+Date:  12/13/26
+
+NEW:
+1) Expanded ucsniff-report with per-interface PCAPNG counts, offline health metrics, Call-ID-grouped pseudonymous SIP session indexes/call-flow events, matching-CSeq setup estimates, authentication-scheme counts, and SDP codec metadata.
+2) Added qualified RTP sequence/jitter and RTCP report summaries; DSCP/VLAN checks; STUN/TURN and TLS/DTLS record metadata; local JSON baselines; multi-capture comparison; and static HTML/CSV exports.
+3) Added privacy profiles, user-authored annotations, local HMAC evidence manifests, owner-only case directories, synthetic regression coverage, and ROADMAP.md status for all 50 proposed items.
+
+NOTE:
+These are offline metadata summaries; RTP, STUN, TURN, TLS, and DTLS indications do not prove negotiation, confirmed streams, or end-to-end media quality. HMAC manifests are symmetric integrity checks, not public-key signatures. Case directories are not encrypted. The legacy C/C++ application, GUI, and dependencies have not been modernized or validated on current operating systems.
+
+---
+
+UCSniff
+
 version:  3.21
 Date:  12/13/26
 
 NEW:
 1) Added ucsniff-report, an offline, metadata-only SIP/SDP exposure summary for classic PCAP and PCAPNG captures.
 2) Added regression tests and GitHub Actions coverage for the Python report helper.
-3) Refreshed README with current helper usage, privacy boundaries, legacy support status, and a clearly labeled modernization roadmap.
+3) Refreshed README with helper usage, privacy boundaries, legacy support status, and a modernization roadmap.
 
 NOTE:
-The legacy C/C++ capture application, GUI, and historical dependencies have not been modernized or validated on current operating systems by this release.
+The legacy C/C++ capture application, GUI, and historical dependencies were not modernized or validated on current operating systems in that release.
 
 ---
 

@@ -1,11 +1,30 @@
-UCSniff 3.21 — 2026-12-13
+UCSniff 3.22 — 2026-12-13
 
-- Added tools/ucsniff_report.py, a standard-library-only offline report helper
-  for classic PCAP and PCAPNG captures.
-- Reports summarize readable SIP/SDP and RTP profile advertisements without
-  including payloads, addresses, phone numbers, or Call-IDs.
-- Added unit tests and GitHub Actions coverage for the report helper.
-- Refreshed README.md with usage, limitations, privacy guidance, and a roadmap.
+- Expanded the standard-library offline PCAP/PCAPNG helper with per-interface
+  packet counts; capture health; Call-ID-grouped pseudonymous SIP session
+  indexes, call-flow events, matching-CSeq setup estimates; STUN/TURN, TLS/DTLS,
+  SDP ICE/codec, RTP sequence/jitter, and aggregate RTCP report-block metadata.
+- Added DSCP/VLAN summaries and local policies, text/JSON/CSV/static HTML
+  output, batch comparisons and quality rows, optional SHA-256 evidence
+  manifests with local HMAC integrity, redaction profiles, annotations, and
+  permission-restricted case workspaces.
+- Automatically generated fields omit raw packet payloads, addresses, phone
+  numbers, Call-IDs, ICE attribute values, SSRCs, and authentication challenge
+  values. User-authored annotations are preserved verbatim. Packet-level
+  protocol and media metrics remain qualified estimates.
+- Added synthetic regression tests, sample policies, and an emoji-rich README
+  plus a feature-by-feature implementation-status roadmap.
 
 The legacy C/C++ capture application and its GUI/dependencies have not been
-modernized or validated for current operating systems in this release.
+modernized or validated for current operating systems. The full
+50-feature proposal remains a roadmap; see ROADMAP.md for verified status.
+
+UCSniff 3.21 — 2026-12-13
+
+- Added the standard-library offline PCAP/PCAPNG report helper for readable
+  SIP/SDP metadata, synthetic regression tests, and Python CI coverage.
+- Refreshed README.md with usage, privacy boundaries, legacy support status,
+  and an initial modernization roadmap.
+
+The legacy C/C++ application and its historical GUI/dependencies were not
+modernized or validated for current operating systems.

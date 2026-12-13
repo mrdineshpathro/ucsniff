@@ -1,0 +1,6 @@
+{
+  "require_secure_rtp_profile": true,
+  "max_standard_rtp_profile_sections": 0,
+  "max_malformed_or_truncated_packets": 0,
+  "max_unsupported_link_type_packets": 0
+}
