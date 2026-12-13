@@ -127,21 +127,3 @@ Polycom Soundpoint VVX 1500C (Realtime Video Monitor works)
 Grandstream GXV3000 (Realtime Video Monitor works)
 Ekiga SIP Client
 Counterpath Eyebeam and Bria SIP Client configured for H.264 Codec
-
-Tested OS Environment:
-Ubuntu 12.04 (UCSniff 3.20 only)
-
-USAGE
-See the USAGE file/link for a detailed description of how to use UCSniff.
-
-CREDITS
-All Ettercap authors and contributors
-IMTelephone ~ http://www.imtelephone.com
-VLC Authors ~ http://www.videolan.org/vlc
-All authors and contributors of SoX (Sound eXchange)
-Evin Hernandez, for testing feedback
-Julian Storer (JUCE Library Author)
-Steve Underwood - SpanDSP (DSP components for telephony/G.722 decoder)
-FFmpeg Authors
-VoIP Hopper credits
-Sam Roberts, for advice about using ethtool to resolve our SEND L3 ERROR issue
