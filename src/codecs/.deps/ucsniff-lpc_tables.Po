@@ -1,0 +1,41 @@
+codecs/ucsniff-lpc_tables.o: codecs/lpc_tables.c \
+ ../include/isac/lpc_tables.h ../include/isac/structs.h \
+ ../include/isac/typedefs.h \
+ /usr/lib/gcc/i686-linux-gnu/4.6/include/stdint.h /usr/include/stdint.h \
+ /usr/include/features.h /usr/include/i386-linux-gnu/bits/predefs.h \
+ /usr/include/i386-linux-gnu/sys/cdefs.h \
+ /usr/include/i386-linux-gnu/bits/wordsize.h \
+ /usr/include/i386-linux-gnu/gnu/stubs.h \
+ /usr/include/i386-linux-gnu/gnu/stubs-32.h \
+ /usr/include/i386-linux-gnu/bits/wchar.h ../include/isac/settings.h \
+ ../include/isac/isac.h ../include/isac/settings.h
+
+../include/isac/lpc_tables.h:
+
+../include/isac/structs.h:
+
+../include/isac/typedefs.h:
+
+/usr/lib/gcc/i686-linux-gnu/4.6/include/stdint.h:
+
+/usr/include/stdint.h:
+
+/usr/include/features.h:
+
+/usr/include/i386-linux-gnu/bits/predefs.h:
+
+/usr/include/i386-linux-gnu/sys/cdefs.h:
+
+/usr/include/i386-linux-gnu/bits/wordsize.h:
+
+/usr/include/i386-linux-gnu/gnu/stubs.h:
+
+/usr/include/i386-linux-gnu/gnu/stubs-32.h:
+
+/usr/include/i386-linux-gnu/bits/wchar.h:
+
+../include/isac/settings.h:
+
+../include/isac/isac.h:
+
+../include/isac/settings.h:

@@ -1,0 +1,1 @@
+libec_os_a-ec_dummy.o: ec_dummy.c

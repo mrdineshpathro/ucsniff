@@ -1,0 +1,3 @@
+ucsniff-ImageData.o: ImageData.cpp ../include/ImageData.h
+
+../include/ImageData.h:
