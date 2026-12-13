@@ -1,0 +1,11 @@
+UCSniff 3.21 — 2026-12-13
+
+- Added tools/ucsniff_report.py, a standard-library-only offline report helper
+  for classic PCAP and PCAPNG captures.
+- Reports summarize readable SIP/SDP and RTP profile advertisements without
+  including payloads, addresses, phone numbers, or Call-IDs.
+- Added unit tests and GitHub Actions coverage for the report helper.
+- Refreshed README.md with usage, limitations, privacy guidance, and a roadmap.
+
+The legacy C/C++ capture application and its GUI/dependencies have not been
+modernized or validated for current operating systems in this release.
