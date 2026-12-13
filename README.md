@@ -6,7 +6,7 @@
 
 UCSniff is a legacy C/C++ VoIP and UC assessment project. This repository update adds a small, offline report helper and a clearer path for modernizing the older application. It does **not** mean that the legacy live-capture application, GUI, or its historical dependencies have been brought up to date or validated on current systems.
 
-> ⚠️ **Status:** The original application dates from the UCSniff 3.20 era (2012). Its old installation guides target obsolete platforms. The new Python report helper is separately testable and requires Python 3.9 or newer.
+> ⚠️ **Status:** The original application dates from the UCSniff 3.20 era (2012). Its old installation guides target obsolete platforms. The new Python report helper is separately testable and requires Python 3.11 or newer.
 
 ## ✨ What’s new
 
