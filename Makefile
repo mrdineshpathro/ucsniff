@@ -235,7 +235,7 @@ SHELL = /bin/bash
 SSLINC = 
 SSLLIB = 
 STRIP = strip
-VERSION = 3.20
+VERSION = 3.22
 YACC = yacc
 YFLAGS = 
 abs_builddir = /home/tmostyn/src/ucsniff/ucsniff-3.20
@@ -315,8 +315,8 @@ EXTRA_DIST = AUTHORS \
              contrib/* \
              doc/*
 
-EXTRA_DIST += README.md NEWS tools/__init__.py tools/ucsniff_report.py \
-              tests/test_ucsniff_report.py \
+EXTRA_DIST += README.md ROADMAP.md NEWS tools/__init__.py tools/ucsniff_report.py \
+              tests/test_ucsniff_report.py examples/report-policy.json \
               .github/workflows/offline-report-tests.yml
 
 CLEANFILES = -R auto4te.cache *~ *.log *.out *.cache *.so ucsniff
